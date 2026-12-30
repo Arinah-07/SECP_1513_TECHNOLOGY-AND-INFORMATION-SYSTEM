@@ -20,4 +20,4 @@ Date: 11 November 2026, Wednesday
 Industrial Talk 4: Future Career for Computer Science / Intelligence Technology Graduates
 Date: 9 December 2026, Wednesday
 
-[Assignment 4_Newsletter_TIS.pdf](https://github.com/user-attachments/files/36656074/Assignment.4_Newsletter_TIS.pdf)
+[Assignment 4_Newsletter_TIS.pdf](https://github.com/user-attachments/files/36656074/
